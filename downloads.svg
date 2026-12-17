@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="32" viewBox="0 0 244 32" role="img" aria-label="34 скачивания установщиков всех версий">
+  <title>34 скачивания установщиков всех версий с GitHub</title>
+  <rect x=".5" y=".5" width="243" height="31" rx="15.5" fill="#09213f" stroke="#2062a4"/>
+  <path d="M23 8v10m-4-4 4 4 4-4m-11 4v3h14v-3" fill="none" stroke="#5dd6ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+  <text x="132" y="21" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#f4f9ff">34 скачивания<tspan fill="#8bdcff"> · все версии</tspan></text>
+</svg>
