@@ -23,6 +23,7 @@
     <link rel="preload" href="assets/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
     <script defer src="site.js"></script>
+    <script defer src="downloads.js"></script>
   </head>
   <body id="top">
     <svg aria-hidden="true" width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -119,14 +120,23 @@
         <img class="art" src="assets/arctic.png" alt="" width="1881" height="836" fetchpriority="high" />
         <div class="wrap">
           <div class="intro">
-            <a
-              class="version"
-              href="https://github.com/Muredsa/Pingvilka/releases/latest"
-              target="_blank"
-              rel="noopener"
-              ><i></i><span id="version">Последний релиз</span
-              ><svg aria-hidden="true" class="icon i-arrow"><use href="#i-arrow" /></svg
-            ></a>
+            <div class="release-info">
+              <a
+                class="version"
+                href="https://github.com/Muredsa/Pingvilka/releases/latest"
+                target="_blank"
+                rel="noopener"
+                ><i></i><span id="version">Последний релиз</span
+                ><svg aria-hidden="true" class="icon i-arrow"><use href="#i-arrow" /></svg
+              ></a>
+              <a id="install-count" href="https://github.com/Muredsa/Pingvilka/releases"
+                 title="Скачивания установщиков всех версий с GitHub" hidden>
+                <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+                </svg>
+                <span></span><span class="sr"> установщиков всех версий с GitHub</span>
+              </a>
+            </div>
             <h1 id="title">VPN включён.<br /><span>Сайты напрямую.</span></h1>
             <p>
               Выберите сайты, приложения и локальные сети для прямого доступа. Пингвилка запомнит ваш выбор и

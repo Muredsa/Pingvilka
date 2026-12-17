@@ -1,0 +1,29 @@
+name: Скачивания установщиков
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-count
+  cancel-in-progress: false
+
+jobs:
+  update-badge:
+    if: github.repository == 'Muredsa/Pingvilka' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Получить скрипт из текущей ревизии
+        run: |
+          git init --quiet
+          git fetch --quiet --no-tags --depth=1 https://github.com/Muredsa/Pingvilka.git "$GITHUB_SHA"
+          git checkout "$GITHUB_SHA" -- docs/downloads.js scripts/download-badge.cjs
+      - name: Обновить значок при изменении числа скачиваний
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/download-badge.cjs --publish

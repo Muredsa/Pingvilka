@@ -251,6 +251,30 @@ footer a {
   min-height: clamp(580px, 45.6vw, 764px);
   padding: 54px 0 72px;
 }
+.release-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+}
+#install-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 550;
+  color: #b6d2ef;
+  white-space: nowrap;
+}
+#install-count .icon {
+  width: 17px;
+  height: 17px;
+  color: var(--cyan);
+}
+#install-count:hover {
+  color: white;
+}
 .version {
   padding: 6px 12px;
   gap: 9px;
