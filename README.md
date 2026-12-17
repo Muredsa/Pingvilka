@@ -15,7 +15,8 @@
   <a href="#examples">Примеры</a> ·
   <a href="#help">Вопросы</a> ·
   <a href="https://github.com/Muredsa/Pingvilka/releases">Все версии</a> ·
-  <a href="https://github.com/Muredsa/Pingvilka/issues/new/choose">Обратная связь</a>
+  <a href="https://github.com/Muredsa/Pingvilka/issues/new/choose">Обратная связь</a> ·
+  <a href="https://pay.cloudtips.ru/p/b5302504">♡ Поддержать проект</a>
 </p>
 
 <picture>
@@ -85,3 +86,7 @@
 [Сообщить о проблеме](https://github.com/Muredsa/Pingvilka/issues/new?template=01-bug.yml) · [Предложить улучшение](https://github.com/Muredsa/Pingvilka/issues/new?template=02-idea.yml) · [Задать вопрос](https://github.com/Muredsa/Pingvilka/issues/new?template=03-question.yml)
 
 Обращения видны всем. Замените реальные IP-адреса, имена компьютеров, рабочие домены и пути примерами. Не прикладывайте экспорт настроек, пароли или полный журнал.
+
+## Поддержать Пингвилку
+
+Если Пингвилка экономит вам время, можно [поблагодарить автора через CloudTips](https://pay.cloudtips.ru/p/b5302504). На странице получателя **Muresda** вы сами выбираете сумму и способ оплаты. Поддержка добровольная. Все функции приложения доступны бесплатно.
