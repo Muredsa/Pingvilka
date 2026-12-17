@@ -11,6 +11,7 @@
   Windows 10 и 11 · Русский интерфейс · Без входа в GitHub
 </p>
 <p align="center">
+  <a href="https://muredsa.github.io/Pingvilka/">Сайт и демо</a> ·
   <a href="#start">Быстрый старт</a> ·
   <a href="#examples">Примеры</a> ·
   <a href="#help">Вопросы</a> ·

@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Пингвилка — прямой доступ к сайтам и программам при включённом VPN</title>
+    <meta
+      name="description"
+      content="Бесплатная программа для Windows 10 и 11 x64. Выберите сайты, приложения и подсети для прямого подключения при работающем VPN. Попробуйте в интерактивном демо."
+    />
+    <meta name="theme-color" content="#030c20" />
+    <meta name="referrer" content="no-referrer" />
+    <meta property="og:title" content="Пингвилка — VPN включён. Сайты напрямую." />
+    <meta
+      property="og:description"
+      content="Настройте прямой доступ для сайтов, программ и локальных сетей в Windows. Бесплатно."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://muredsa.github.io/Pingvilka/" />
+    <meta property="og:url" content="https://muredsa.github.io/Pingvilka/" />
+    <meta property="og:image" content="https://muredsa.github.io/Pingvilka/assets/arctic.png" />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="preload" href="assets/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body id="top">
+    <svg aria-hidden="true" width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-win" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M1 1h10.25v10.25H1zm11.75 0H23v10.25H12.75zM1 12.75h10.25V23H1zm11.75 0H23V23H12.75z"
+        />
+      </symbol>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .9A11.3 11.3 0 0 0 8.43 22.92c.56.1.77-.25.77-.54v-2.11c-3.14.68-3.8-1.34-3.8-1.34-.51-1.31-1.25-1.66-1.25-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.51-.29-5.15-1.26-5.15-5.59 0-1.23.44-2.25 1.16-3.04-.12-.29-.5-1.44.11-3 0 0 .95-.3 3.11 1.16a10.8 10.8 0 0 1 5.66 0c2.16-1.46 3.1-1.16 3.1-1.16.62 1.56.23 2.71.11 3 .73.79 1.16 1.81 1.16 3.04 0 4.34-2.65 5.3-5.17 5.58.41.35.77 1.04.77 2.1v3.11c0 .3.2.65.78.54A11.3 11.3 0 0 0 12 .9Z"
+        />
+      </symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24">
+        <path
+          d="M20.3 5.4a5.5 5.5 0 0 0-7.8 0l-.5.5-.5-.5a5.5 5.5 0 0 0-7.8 7.8l8.3 8 8.3-8a5.5 5.5 0 0 0 0-7.8Z"
+        />
+      </symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <path stroke="none" fill="currentColor" d="M10 7.9v8.2l6.4-4.1z" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11" /></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5z" />
+        <path d="m8.5 11.5 2.5 2.5 4.5-5" />
+      </symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <ellipse cx="12" cy="12" rx="4.5" ry="9.5" />
+        <path d="M3 12h18" />
+      </symbol>
+      <symbol id="i-app" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="3" />
+        <path d="M2 9h20M6 6.5h.1M9 6.5h.1" />
+      </symbol>
+      <symbol id="i-lan" viewBox="0 0 24 24">
+        <rect x="9" y="2" width="6" height="5" rx="1" />
+        <path d="M12 7v5m-7 4v-4h14v4" />
+        <rect x="2" y="16" width="6" height="5" rx="1" />
+        <rect x="16" y="16" width="6" height="5" rx="1" />
+      </symbol>
+      <symbol id="i-route" viewBox="0 0 24 24">
+        <circle cx="6" cy="6" r="3" />
+        <circle cx="18" cy="6" r="3" />
+        <path d="M6 9c0 5 6 3 6 9v3m6-12c0 5-6 3-6 9" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <path d="M12 6v6l4 2" />
+      </symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8" /></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M8 20H4v-4m12 4h4v-4" /></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <path d="M12 11v5m0-9v.2" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#demo">К демонстрации</a>
+    <header>
+      <div class="wrap bar">
+        <a href="#top" class="logo"><img src="assets/logo.png" width="40" height="40" alt="" />Пингвилка</a>
+        <nav id="nav" aria-label="Разделы страницы">
+          <a href="#demo">Демо</a><a href="#features">Возможности</a><a href="#start">Установка</a
+          ><a href="#faq">Вопросы</a>
+          <a class="mobile-git" href="https://github.com/Muredsa/Pingvilka"
+            ><svg aria-hidden="true" class="icon i-github"><use href="#i-github" /></svg>GitHub</a
+          >
+        </nav>
+        <div class="bar-actions">
+          <a class="github" href="https://github.com/Muredsa/Pingvilka" target="_blank" rel="noopener"
+            ><svg aria-hidden="true" class="icon i-github"><use href="#i-github" /></svg>GitHub</a
+          ><a class="tip" href="https://pay.cloudtips.ru/p/b5302504" target="_blank" rel="noopener noreferrer"
+            ><svg aria-hidden="true" class="icon i-heart"><use href="#i-heart" /></svg>Поддержать</a
+          >
+          <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+            <svg aria-hidden="true" class="icon i-menu"><use href="#i-menu" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <img class="art" src="assets/arctic.png" alt="" width="1881" height="836" fetchpriority="high" />
+        <div class="wrap">
+          <div class="intro">
+            <a
+              class="version"
+              href="https://github.com/Muredsa/Pingvilka/releases/latest"
+              target="_blank"
+              rel="noopener"
+              ><i></i><span id="version">Последний релиз</span
+              ><svg aria-hidden="true" class="icon i-arrow"><use href="#i-arrow" /></svg
+            ></a>
+            <h1 id="title">VPN включён.<br /><span>Сайты напрямую.</span></h1>
+            <p>
+              Выберите сайты, приложения и локальные сети для прямого доступа. Пингвилка запомнит ваш выбор и
+              восстановит маршруты после перезагрузки.
+            </p>
+            <div class="buttons">
+              <a href="https://github.com/Muredsa/Pingvilka/releases/latest" class="btn primary download"
+                ><svg aria-hidden="true" class="icon i-win"><use href="#i-win" /></svg>Скачать для Windows</a
+              ><a class="btn secondary" href="#demo"
+                ><svg aria-hidden="true" class="icon i-play"><use href="#i-play" /></svg>Попробовать демо</a
+              >
+            </div>
+            <div class="meta">Windows 10 и 11 <b>·</b> x64 <b>·</b> Бесплатно<span id="size"></span></div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap demo section" id="demo" aria-labelledby="demo-title">
+        <div class="head">
+          <h2 id="demo-title">Попробуйте в деле</h2>
+          <p>Включите прямой доступ для любой записи и проследите за маршрутом.</p>
+        </div>
+        <div class="console">
+          <div class="toolbar">
+            <div class="demo-brand">
+              <img src="assets/logo.png" alt="" width="30" height="30" />Пингвилка <span>Демо</span>
+            </div>
+            <div class="toolbar-right">
+              <span class="online"><i></i>VPN включён</span>
+              <button id="reset" title="Сбросить демо" aria-label="Сбросить демо">
+                <svg aria-hidden="true" class="icon i-reset"><use href="#i-reset" /></svg><span>Сбросить</span>
+              </button>
+            </div>
+          </div>
+          <div class="board">
+            <div class="control">
+              <div class="listhead">
+                <h3>Мой список</h3>
+                <button id="add">
+                  <svg aria-hidden="true" class="icon i-plus"><use href="#i-plus" /></svg>Добавить
+                </button>
+              </div>
+              <div id="rows"></div>
+              <noscript>Включите JavaScript, чтобы переключать маршруты в демо.</noscript>
+            </div>
+            <div class="network">
+              <div class="node source">
+                <img src="assets/logo.png" width="58" height="58" alt="Пингвилка" />
+              </div>
+              <svg class="paths" aria-hidden="true" viewBox="0 0 300 220" preserveAspectRatio="none">
+                <path id="direct-arc" d="M0 110 C128 110 100 29 208 29 H300" />
+                <path id="vpn-arc" d="M0 110 C128 110 100 191 208 191 H300" />
+                <g class="dots direct">
+                  <circle r="4">
+                    <animateMotion dur="2.6s" repeatCount="indefinite">
+                      <mpath href="#direct-arc" />
+                    </animateMotion>
+                  </circle>
+                </g>
+                <g class="dots vpn">
+                  <circle r="4">
+                    <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#vpn-arc" /></animateMotion>
+                  </circle>
+                </g>
+              </svg>
+              <div class="node dest direct">
+                <svg aria-hidden="true" class="icon i-globe"><use href="#i-globe" /></svg>
+                <div>Напрямую<small id="direct-count"></small></div>
+              </div>
+              <div class="node dest vpn">
+                <svg aria-hidden="true" class="icon i-shield"><use href="#i-shield" /></svg>
+                <div>Через VPN<small id="vpn-count"></small></div>
+              </div>
+            </div>
+          </div>
+          <div class="hint">
+            <svg aria-hidden="true" class="icon i-info"><use href="#i-info" /></svg>Демо работает только на этой
+            странице и не меняет настройки вашего компьютера.
+          </div>
+          <div class="sr" role="status" id="status"></div>
+        </div>
+      </section>
+      <section class="features wrap section" id="features">
+        <div class="feature-copy">
+          <h2>Всё под контролем</h2>
+          <div class="point">
+            <svg aria-hidden="true" class="icon i-route"><use href="#i-route" /></svg>
+            <div>
+              <h3>Правила для разных задач</h3>
+              <p>
+                Добавьте адрес сайта, маску вроде *.ru, программу или целую подсеть. Исключения имеют приоритет.
+              </p>
+            </div>
+          </div>
+          <div class="point">
+            <svg aria-hidden="true" class="icon i-reset"><use href="#i-reset" /></svg>
+            <div>
+              <h3>Автовосстановление</h3>
+              <p>
+                Служба Windows проверяет маршруты в фоне и восстанавливает их после перезагрузки или смены сети.
+              </p>
+            </div>
+          </div>
+          <div class="point">
+            <svg aria-hidden="true" class="icon i-clock"><use href="#i-clock" /></svg>
+            <div>
+              <h3>Срок для каждой записи</h3>
+              <p>
+                Храните найденные IP час, неделю или бессрочно. В «Активности» видно, какое правило добавило
+                адрес.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button class="screen" id="enlarge" aria-label="Увеличить снимок приложения">
+          <img
+            src="assets/desktop.png"
+            width="1200"
+            height="854"
+            alt="Обзор маршрутов Пингвилки в Windows"
+            loading="lazy"
+          /><span
+            ><svg aria-hidden="true" class="icon i-expand"><use href="#i-expand" /></svg
+          ></span>
+        </button>
+      </section>
+      <section class="wrap section start" id="start">
+        <h2>Как начать</h2>
+        <ol>
+          <li>
+            <h3>Установите Пингвилку</h3>
+            <p>
+              <a class="download" href="https://github.com/Muredsa/Pingvilka/releases/latest"
+                >Скачайте установщик</a
+              >
+              с GitHub и запустите его с правами администратора. В меню «Пуск» откройте Пингвилку.
+            </p>
+          </li>
+          <li>
+            <h3>Выберите адреса</h3>
+            <p>
+              Проверьте готовые записи. Нажмите «Добавить», укажите сайт, программу или сеть, затем «Проверить»
+              и «Сохранить».
+            </p>
+          </li>
+          <li>
+            <h3>Включите прямой доступ</h3>
+            <p>
+              На вкладке «Обзор» включите прямой доступ и откройте нужный сайт заново. Проверить путь можно в
+              «Активности».
+            </p>
+          </li>
+        </ol>
+        <p class="hint">
+          <svg aria-hidden="true" class="icon i-info"><use href="#i-info" /></svg>Маршруты действуют для всех
+          программ на компьютере, которые обращаются к одному IP.
+        </p>
+      </section>
+      <section class="wrap section faq" id="faq">
+        <div>
+          <h2>Частые вопросы</h2>
+          <a class="ask" href="https://github.com/Muredsa/Pingvilka/issues/new/choose"
+            >Задать вопрос на GitHub <svg aria-hidden="true" class="icon i-up"><use href="#i-up" /></svg
+          ></a>
+        </div>
+        <div>
+          <details>
+            <summary>
+              Нужно ли отключать VPN?<svg aria-hidden="true" class="icon i-down"><use href="#i-down" /></svg>
+            </summary>
+            <p>
+              Оставьте VPN включённым. Пингвилка меняет маршруты Windows для выбранных адресов. Если VPN
+              блокирует все прямые подключения, одного изменения маршрута может быть недостаточно.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Что произойдёт с другими сайтами на том же IP?<svg aria-hidden="true" class="icon i-down">
+                <use href="#i-down" />
+              </svg>
+            </summary>
+            <p>
+              Маршрут действует на весь компьютер. Если несколько сайтов или приложений используют один IP, их
+              трафик тоже может пойти напрямую. Удалите запись или добавьте исключение, чтобы вернуть выбор пути
+              Windows. Исключение само по себе не гарантирует подключение через VPN.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Почему после изменения маршрута соединение осталось в VPN?<svg
+                aria-hidden="true"
+                class="icon i-down"
+              >
+                <use href="#i-down" />
+              </svg>
+            </summary>
+            <p>
+              Новый маршрут применяется к новым подключениям. Уже открытый сеанс может остаться на старом
+              адаптере. Сохраните работу и подключитесь заново. Во вкладке «Активность» можно проверить и
+              маршрут, и адаптер открытого соединения.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Нужно ли держать окно открытым?<svg aria-hidden="true" class="icon i-down">
+                <use href="#i-down" />
+              </svg>
+            </summary>
+            <p>
+              Нет. Служба Windows работает в фоне и запускается вместе с системой. Чтобы вернуть обычную
+              маршрутизацию, нажмите «Приостановить» на вкладке «Обзор».
+            </p>
+          </details>
+          <details>
+            <summary>
+              Почему установщик называется RouteRU?<svg aria-hidden="true" class="icon i-down">
+                <use href="#i-down" />
+              </svg>
+            </summary>
+            <p>
+              Так называлась Пингвилка до версии 0.2.0. Старое имя файла сохранено для совместимости с
+              обновлениями. Установщик запрашивает права администратора для установки службы Windows.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Как проверить файл и получить обновления?<svg aria-hidden="true" class="icon i-down">
+                <use href="#i-down" />
+              </svg>
+            </summary>
+            <p>
+              Скачивайте EXE из
+              <a href="https://github.com/Muredsa/Pingvilka/releases/latest">официального выпуска</a>. У файла
+              нет подписи Authenticode. Сравните его SHA-256 с файлом .sha256 из того же выпуска. В самой
+              Пингвилке откройте «Настройки → Обновления → Проверить». Приложение проверяет подпись данных
+              выпуска и контрольную сумму установщика.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Сколько стоит Пингвилка?<svg aria-hidden="true" class="icon i-down"><use href="#i-down" /></svg>
+            </summary>
+            <p>
+              Все функции бесплатны. Если программа помогла, можно
+              <a href="https://pay.cloudtips.ru/p/b5302504" target="_blank" rel="noopener noreferrer"
+                >поддержать разработчика через CloudTips</a
+              >. Сумму вы выбираете сами.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="final">
+        <div class="wrap">
+          <img src="assets/logo.png" alt="" width="68" height="68" loading="lazy" />
+          <h2>Пингвилка для Windows</h2>
+          <p>Бесплатно для Windows 10 и 11 x64</p>
+          <a href="https://github.com/Muredsa/Pingvilka/releases/latest" class="btn primary download"
+            ><svg aria-hidden="true" class="icon i-win"><use href="#i-win" /></svg>Скачать для Windows</a
+          ><a class="releases" href="https://github.com/Muredsa/Pingvilka/releases"
+            >Все версии на GitHub <svg aria-hidden="true" class="icon i-up"><use href="#i-up" /></svg
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="#top" class="logo"><img src="assets/logo.png" width="40" height="40" alt="" />Пингвилка</a
+        ><a href="https://github.com/Muredsa/Pingvilka/issues/new/choose">Обратная связь</a
+        ><a href="https://github.com/Muredsa/Pingvilka"
+          ><svg aria-hidden="true" class="icon i-github"><use href="#i-github" /></svg>GitHub</a
+        ><a class="tip" href="https://pay.cloudtips.ru/p/b5302504" target="_blank" rel="noopener noreferrer"
+          ><svg aria-hidden="true" class="icon i-heart"><use href="#i-heart" /></svg>Поддержать</a
+        >
+      </div>
+    </footer>
+    <dialog id="add-dialog" aria-labelledby="add-title">
+      <form id="new-rule">
+        <div class="dialog-title">
+          <h3 id="add-title">Добавить в демо</h3>
+          <button type="button" data-close aria-label="Закрыть">
+            <svg aria-hidden="true" class="icon i-close"><use href="#i-close" /></svg>
+          </button>
+        </div>
+        <label
+          >Тип записи<select id="kind">
+            <option value="site">Сайт</option>
+            <option value="app">Приложение</option>
+            <option value="net">IP или подсеть</option>
+          </select></label
+        >
+        <label
+          ><span id="field-name">Адрес сайта</span
+          ><input
+            id="target"
+            placeholder="example.ru"
+            required
+            maxlength="180"
+            autocomplete="off"
+            spellcheck="false"
+            autofocus
+        /></label>
+        <p>Используйте пример. Запись останется в демо до перезагрузки страницы.</p>
+        <div class="form-actions">
+          <button class="btn secondary" data-close type="button">Отмена</button
+          ><button class="btn primary">Добавить</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="viewer" aria-label="Снимок приложения">
+      <button data-close aria-label="Закрыть">
+        <svg aria-hidden="true" class="icon i-close"><use href="#i-close" /></svg></button
+      ><img alt="Главное окно Пингвилки" src="assets/desktop.png" loading="lazy" />
+    </dialog>
+  </body>
+</html>
