@@ -1,0 +1,15 @@
+name: Задать вопрос
+description: Помощь с настройкой или использованием Пингвилки
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Обращение будет публичным.** Скройте адреса, имена пользователей, домены и пути к файлам. Не публикуйте пароли, экспорт настроек или полные журналы.
+  - type: textarea
+    id: question
+    attributes:
+      label: Что вы хотите узнать?
+      description: Укажите версию Windows и Пингвилки, если вопрос связан с настройкой.
+    validations:
+      required: true

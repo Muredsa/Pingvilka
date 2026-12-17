@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Частые вопросы
+    url: https://github.com/Muredsa/Pingvilka#help
+    about: Установка, работа службы и обновления
+  - name: Последняя версия для Windows
+    url: https://github.com/Muredsa/Pingvilka/releases/latest
+    about: Загрузить установщик и посмотреть изменения

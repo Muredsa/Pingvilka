@@ -1,0 +1,19 @@
+name: Предложить улучшение
+description: Какая возможность сделала бы программу удобнее
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Обращение будет публичным.** Скройте адреса, имена пользователей, домены и пути к файлам. Не публикуйте пароли, экспорт настроек или полные журналы.
+  - type: textarea
+    id: need
+    attributes:
+      label: Какую задачу хотите решить?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Как это могло бы работать?
+      description: Опишите удобный для вас сценарий.

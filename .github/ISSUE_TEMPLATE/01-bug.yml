@@ -1,0 +1,38 @@
+name: Сообщить о проблеме
+description: Что не работает и как это повторить
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Обращение будет публичным.** Скройте адреса, имена пользователей, домены и пути к файлам. Не публикуйте пароли, экспорт настроек или полные журналы.
+  - type: input
+    id: version
+    attributes:
+      label: Версия Пингвилки
+      placeholder: Например, 0.2.1
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Операционная система
+      options:
+        - Windows 10
+        - Windows 11
+        - Другая версия Windows
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить проблему?
+      description: Какие действия вы выполнили? Если используете VPN, укажите название программы без параметров подключения.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что получилось и какой результат вы ожидали?
+    validations:
+      required: true
